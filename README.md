@@ -65,7 +65,6 @@
 | Project | Description | Stack |
 |---|---|---|
 | 📱 **[absen-app](https://github.com/8uNny29/absen-app)** | One-tap attendance form auto-filler for Google Forms | React Native, Expo, TypeScript |
-| 🎮 **[fivem-scripting-journey](https://github.com/8uNny29/fivem-scripting-journey)** | FiveM QBox server scripts — jobs, props, and game mechanics | Lua |
 | 🏥 **Medical Records Automation** 🔒 | Headless browser automation for medical records data input | Node.js, Puppeteer |
 | 💌 **Bamey Kabarin** 🔒 | Real-time couples communication app | React Native, Expo, Supabase |
 
