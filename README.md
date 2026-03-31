@@ -85,7 +85,7 @@
 > Open for **freelance work** — data entry automation, backend scripts, and mobile apps.
 
 - 💼 Upwork: coming soon
-- 📧 Reach me via [LinkedIn](https://www.linkedin.com/in/m.rafirabani29) or Instagram **@m.rafirabani29**
+- 📧 Reach me via [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-rabani/?locale=en-US) or Instagram **@m.rafirabani29**
 
 ---
 
