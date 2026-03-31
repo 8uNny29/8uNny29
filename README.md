@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://jasainput.id" target="_blank">
+  <a href="https://www.instagram.com/jasainput.id/" target="_blank">
     <img src="https://img.shields.io/badge/jasainput.id-0a66c2?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/m.rafirabani29" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammad-rafi-rabani/?locale=en-US" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.youtube.com/channel/UCpu0ctavmn6Kw0LuC6XutNg" target="_blank">
