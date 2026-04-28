@@ -25,7 +25,6 @@
 - 🎓 Fresh graduate from **SMKS Bina Siswa 2 Cililin** — Teknik Komputer dan Jaringan
 - 🛠️ Freelancer at **[jasainput.id](https://www.instagram.com/jasainput.id/)** — data entry & web automation services
 - 🎮 FiveM server developer for **History** (QBox framework)
-- 📱 Building mobile apps with **React Native + Expo + Supabase**
 - 🎯 Career goal: **Backend Developer** (Node.js + Express)
 - 💡 I learn best by building real things — tutorials are boring
 
