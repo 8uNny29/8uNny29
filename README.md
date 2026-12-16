@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Bani 👋</h1>
 
 <p align="center">
-  <b>Backend Developer & Automation Engineer</b><br/>
+  <b>IT Enthusiast</b><br/>
   Building with Node.js · Next.js<br/>
   <i>Cililin, West Java, Indonesia 🇮🇩</i>
 </p>
