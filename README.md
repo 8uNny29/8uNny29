@@ -84,7 +84,7 @@
 > Open for **freelance work** — web & e-commerce development, backend scripts, and data entry automation.
 
 - 💼 Upwork: coming soon
-- 📧 Reach me via [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-rabani/?locale=en-US) or Instagram **@m.rafirabani29**
+- 📧 Reach me via [LinkedIn](https://www.linkedin.com/in/muhammad-rafi-rabani/?locale=en-US) or [Instagram](https://www.instagram.com/m.rafirabani29/)
 
 ---
 
